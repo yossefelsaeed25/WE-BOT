@@ -1,2 +1,0 @@
-# WE-BOT
-smart assistant
